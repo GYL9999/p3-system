@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+
+# Logs
+logs/
+*.log
+
+# Generated data — produced by cron (p3_weekly.sh, p3_daily.sh)
+data/*.csv
+
+# Experiment outputs
+docs/experiments/*.csv
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
